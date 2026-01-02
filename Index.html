@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sonarthix — Coming Soon</title>
+  <meta name="description" content="Sonarthix is coming soon. Screening-grade room acoustics reports, fast." />
+  <style>
+    :root{
+      --bg1:#07131f;
+      --bg2:#0b2135;
+      --card:#0f2740cc;
+      --line:#1f3a55;
+      --text:#f4f7ff;
+      --muted:#b8c7da;
+      --accent:#7aa2ff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial;
+      color:var(--text);
+      min-height:100vh;
+      background:
+        radial-gradient(1200px 800px at 20% 10%, rgba(122,162,255,.22), transparent 60%),
+        radial-gradient(900px 600px at 80% 90%, rgba(52,211,153,.10), transparent 55%),
+        linear-gradient(160deg,var(--bg1),var(--bg2));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+    .wrap{
+      width:min(980px, 100%);
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 860px){
+      .wrap{grid-template-columns:1fr}
+    }
+    .panel{
+      border:1px solid var(--line);
+      background:var(--card);
+      backdrop-filter: blur(10px);
+      border-radius:18px;
+      padding:22px;
+      box-shadow: 0 18px 45px rgba(0,0,0,.35);
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      margin-bottom:14px;
+    }
+    .logo{
+      width:54px;height:54px;
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,.16);
+      display:flex;align-items:center;justify-content:center;
+      background: rgba(255,255,255,.04);
+      overflow:hidden;
+      flex:0 0 auto;
+    }
+    /* Replace with your real logo file:
+       <img src="sonarthix-logo.png" alt="Sonarthix" /> */
+    .logo svg{width:34px;height:34px}
+    .name{
+      font-weight:900;
+      letter-spacing:-0.03em;
+      font-size:20px;
+      line-height:1.1;
+    }
+    .tag{
+      color:var(--muted);
+      font-size:13px;
+      margin-top:2px;
+    }
+    h1{
+      margin:10px 0 8px;
+      font-size:34px;
+      line-height:1.1;
+      letter-spacing:-0.04em;
+    }
+    p{margin:8px 0;color:var(--muted)}
+    .pillrow{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+    .pill{
+      font-size:12px;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background:rgba(0,0,0,.18);
+      color:#e8efff;
+      white-space:nowrap;
+    }
+    .cta{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin-top:14px;
+      align-items:center;
+    }
+    .btn{
+      appearance:none;
+      border:1px solid rgba(122,162,255,.55);
+      background:linear-gradient(180deg, rgba(122,162,255,.95), rgba(122,162,255,.75));
+      color:#08131e;
+      font-weight:900;
+      padding:10px 14px;
+      border-radius:12px;
+      cursor:pointer;
+      text-decoration:none;
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+    }
+    .btn.secondary{
+      background:transparent;
+      color:var(--text);
+      border:1px solid rgba(255,255,255,.18);
+      font-weight:750;
+    }
+    .small{
+      font-size:12px;color:var(--muted)
+    }
+    .form{
+      display:flex;
+      gap:10px;
+      margin-top:12px;
+      flex-wrap:wrap;
+    }
+    input[type="email"]{
+      flex:1 1 220px;
+      padding:10px 12px;
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,.16);
+      background:rgba(0,0,0,.18);
+      color:var(--text);
+      outline:none;
+    }
+    input[type="email"]::placeholder{color:#9fb1c8}
+    .side h2{
+      margin:0 0 10px;
+      font-size:16px;
+      letter-spacing:-0.02em;
+      color:#e8efff;
+    }
+    .list{
+      margin:0;padding-left:18px;color:var(--muted);font-size:14px
+    }
+    .list li{margin:8px 0}
+    .fineprint{
+      margin-top:14px;
+      font-size:11px;
+      color:#9fb1c8;
+      border-top:1px solid rgba(255,255,255,.10);
+      padding-top:12px;
+    }
+    .kicker{
+      color:#cfe0ff;
+      font-size:13px;
+      font-weight:800;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      opacity:.9;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap" role="main">
+    <section class="panel">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <!-- Minimal placeholder mark. Swap this for your real logo image if you want. -->
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M4 12c3-6 13-6 16 0" stroke="rgba(255,255,255,.95)" stroke-width="2" stroke-linecap="round"/>
+            <path d="M6 14c2.4-3.8 9.6-3.8 12 0" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-linecap="round"/>
+            <path d="M8 16c1.7-2 6.3-2 8 0" stroke="rgba(255,255,255,.55)" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="12" cy="18.2" r="1.2" fill="rgba(255,255,255,.95)"/>
+          </svg>
+        </div>
+        <div>
+          <div class="name">SONARTHIX</div>
+          <div class="tag">Screening-grade room acoustics reports.</div>
+        </div>
+      </div>
+
+      <div class="kicker">Coming soon</div>
+      <h1>Know what your room needs — fast.</h1>
+      <p>
+        Sonarthix helps teams estimate or measure RT60 and generate a concise one-page treatment summary, with a technical appendix for checking.
+      </p>
+
+      <div class="pillrow" aria-label="Highlights">
+        <span class="pill">1-page client report</span>
+        <span class="pill">Octave-band appendix</span>
+        <span class="pill">Treatment options + cost range</span>
+        <span class="pill">Independent review option</span>
+      </div>
+
+      <div class="cta">
+        <a class="btn" href="#notify">Notify me</a>
+        <a class="btn secondary" href="mailto:hello@sonarthix.com?subject=Sonarthix%20interest">Contact</a>
+        <span class="small">Launching soon. Early access is limited.</span>
+      </div>
+
+      <form class="form" id="notify" onsubmit="event.preventDefault(); alert('Thanks — you’re on the list (placeholder).');">
+        <input type="email" required placeholder="Email for early access (placeholder form)" aria-label="Email address">
+        <button class="btn" type="submit">Join waitlist</button>
+      </form>
+
+      <div class="fineprint">
+        Sonarthix outputs are screening-grade decision support and do not replace a full acoustic assessment where required.
+      </div>
+    </section>
+
+    <aside class="panel side">
+      <h2>What it will do</h2>
+      <ul class="list">
+        <li>Capture room dimensions, use case and finishes with a simple guided flow.</li>
+        <li>Estimate RT60 (Sabine) or accept measured RT values when provided.</li>
+        <li>Recommend alternative treatment packages (Class A–E examples) to hit target criteria.</li>
+        <li>Generate a clean print-ready PDF-style report for clients.</li>
+      </ul>
+
+      <h2 style="margin-top:18px;">Who it’s for</h2>
+      <ul class="list">
+        <li>Facilities and workplace teams managing many meeting rooms.</li>
+        <li>Fit-out and design teams needing fast acoustic direction.</li>
+        <li>Manufacturers who want independent verification options.</li>
+      </ul>
+
+      <div class="fineprint">
+        Want a demo when ready? Email <strong>hello@sonarthix.com</strong> (replace with your real address).
+      </div>
+    </aside>
+  </main>
+</body>
+</html>
+```0
